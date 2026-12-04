@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Rahul sharma patil",
+        "phone": "7898675637",
+        "email": "rahul.patil@gmail.com",
+        "address": "nagar,maharashtra"
+    },
+    {
+        "name": "priya patil",
+        "phone": "9123456780",
+        "email": "priya.patil@gmail.com",
+        "address": "Pune, Maharashtra"
+    },
+    {
+        "name": "Amit Deshmukh",
+        "phone": "9234567810",
+        "email": "amit.deshmukh@gmail.com",
+        "address": "kolhapur"
+    },
+    {
+        "name": "pooja raskar",
+        "phone": "234567899",
+        "email": "pooja121@gmail.com",
+        "address": "newasa"
+    }
+]
